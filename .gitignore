@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*.sav
+*.bak
+.DS_Store
+Thumbs.db
+~$*
