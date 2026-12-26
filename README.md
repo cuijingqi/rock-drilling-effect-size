@@ -1,6 +1,6 @@
 # Rotary-cutting drilling of sandstone
 
-Data, code and model files for the article **"Magnitudes and resolvability limits of control parameter effects in rotary-cutting rock drilling"** (working title; Jingqi Cui, Shunchuan Wu, et al., in preparation).
+Data, code and model files for the article **"Magnitudes and resolvability limits of control parameter effects in rotary-cutting rock drilling"** (Jingqi Cui, Shunchuan Wu, et al.).
 
 ![Torque, weight on bit and specific energy of the 44 holes](figures/drilling_data.png)
 
