@@ -27,7 +27,7 @@ import ruptures as rpt
 FS = 10.0                      # sampling frequency, Hz
 BIT_DIAMETER_MM = 60.0
 
-# Parameters as listed in Table 4 of the article
+# Parameters listed in Table 4 of the article; init_stop and step_thr are additional settings of the code
 DEFAULTS = dict(
     pen=5.0,          # PELT penalty
     min_mm=1.0,       # minimum PELT segment length, mm
