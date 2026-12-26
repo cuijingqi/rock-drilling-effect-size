@@ -13,8 +13,7 @@ Data, code and model files for the article **"Response effect sizes and resolvab
 | `data/hole_statistics.csv` | Drilling responses of the 44 holes |
 | `code/stable_section.py` | Identification of the stable drilling section |
 | `dem_model/` | PFC2D input files of the outer- and inner-cutter models |
-
-The Supplementary Material will be added when the article is published.
+| `Supplementary_Material.pdf` | Sensitivity tests and fragmentation statistics of the single-cutter model |
 
 ## Drilling data
 
